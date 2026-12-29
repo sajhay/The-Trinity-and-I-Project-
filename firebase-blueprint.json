@@ -1,0 +1,461 @@
+{
+  "entities": {
+    "SiteSettings": {
+      "title": "SiteSettings",
+      "description": "Editable organisation copy, community counters, gathering schedule, and links for Trinity and I.",
+      "type": "object",
+      "properties": {
+        "organizationName": { "type": "string", "maxLength": 100 },
+        "tagline": { "type": "string", "maxLength": 300 },
+        "heroHeadline": { "type": "string", "maxLength": 200 },
+        "heroSubheadline": { "type": "string", "maxLength": 300 },
+        "heroIntro": { "type": "string", "maxLength": 1000 },
+        "whoWeAreHeading": { "type": "string", "maxLength": 200 },
+        "whoWeAreBody": { "type": "string", "maxLength": 3000 },
+        "whoWeAreScripture": { "type": "string", "maxLength": 500 },
+        "whoWeAreScriptureRef": { "type": "string", "maxLength": 100 },
+        "visionStatement": { "type": "string", "maxLength": 1000 },
+        "missionStatement": { "type": "string", "maxLength": 1000 },
+        "originStory": { "type": "string", "maxLength": 5000 },
+        "philosophyText": { "type": "string", "maxLength": 3000 },
+        "leadershipNote": { "type": "string", "maxLength": 2000 },
+        "founderBio": { "type": "string", "maxLength": 3000 },
+        "scriptureReflectionTitle": { "type": "string", "maxLength": 200 },
+        "scriptureReflectionVerse": { "type": "string", "maxLength": 1000 },
+        "scriptureReflectionRef": { "type": "string", "maxLength": 100 },
+        "scriptureReflectionNote": { "type": "string", "maxLength": 3000 },
+        "memberCount": { "type": "number" },
+        "memberCountSource": { "type": "string", "maxLength": 150 },
+        "foundedDate": { "type": "string", "maxLength": 100 },
+        "consecutiveStudyDays": { "type": "number" },
+        "childrenReached": { "type": "number" },
+        "volunteersCount": { "type": "number" },
+        "wednesdayTime": { "type": "string", "maxLength": 200 },
+        "saturdayTime": { "type": "string", "maxLength": 200 },
+        "meetingTimezone": { "type": "string", "maxLength": 100 },
+        "gatheringPlatform": { "type": "string", "maxLength": 200 },
+        "gatheringLink": { "type": "string", "maxLength": 500 },
+        "goodnightWording": { "type": "string", "maxLength": 500 },
+        "contactEmail": { "type": "string", "maxLength": 200 },
+        "whatsappHandle": { "type": "string", "maxLength": 200 },
+        "communityJoinUrl": { "type": "string", "maxLength": 500 },
+        "instagramUrl": { "type": "string", "maxLength": 500 },
+        "tiktokUrl": { "type": "string", "maxLength": 500 },
+        "substackUrl": { "type": "string", "maxLength": 500 },
+        "youtubeUrl": { "type": "string", "maxLength": 500 },
+        "twitterUrl": { "type": "string", "maxLength": 500 },
+        "facebookUrl": { "type": "string", "maxLength": 500 },
+        "donationDetailsEnabled": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "organizationName",
+        "tagline",
+        "heroHeadline",
+        "heroSubheadline",
+        "heroIntro",
+        "visionStatement",
+        "missionStatement",
+        "updatedAt"
+      ]
+    },
+    "Project": {
+      "title": "Project",
+      "description": "Outreach and ministry initiatives undertaken by Trinity and I.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "maxLength": 200 },
+        "slug": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "category": {
+          "type": "string",
+          "enum": ["Outreach", "Bible Study", "Fellowship", "Discipleship", "Community Support"]
+        },
+        "status": {
+          "type": "string",
+          "enum": ["Upcoming", "Ongoing", "Completed"]
+        },
+        "summary": { "type": "string", "maxLength": 600 },
+        "description": { "type": "string", "maxLength": 5000 },
+        "reason": { "type": "string", "maxLength": 3000 },
+        "objectives": { "type": "array" },
+        "dateLabel": { "type": "string", "maxLength": 100 },
+        "location": { "type": "string", "maxLength": 200 },
+        "activities": { "type": "array" },
+        "peopleReached": { "type": "string", "maxLength": 300 },
+        "financialSummary": { "type": "string", "maxLength": 1500 },
+        "outcomes": { "type": "string", "maxLength": 3000 },
+        "reportUrl": { "type": "string", "maxLength": 500 },
+        "reportTitle": { "type": "string", "maxLength": 200 },
+        "sponsorshipNeeds": { "type": "string", "maxLength": 1000 },
+        "featured": { "type": "boolean" },
+        "published": { "type": "boolean" },
+        "sortOrder": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "title",
+        "slug",
+        "category",
+        "status",
+        "summary",
+        "description",
+        "dateLabel",
+        "location",
+        "featured",
+        "published",
+        "sortOrder",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "MediaAsset": {
+      "title": "MediaAsset",
+      "description": "Verified documentary photographs and videos uploaded by administrators.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "maxLength": 200 },
+        "caption": { "type": "string", "maxLength": 500 },
+        "imageUrl": { "type": "string", "maxLength": 250000 },
+        "mediaType": { "type": "string", "enum": ["image", "video"] },
+        "projectId": { "type": "string", "maxLength": 128 },
+        "section": { "type": "string", "enum": ["hero", "community", "outreach", "project"] },
+        "dateLabel": { "type": "string", "maxLength": 100 },
+        "location": { "type": "string", "maxLength": 200 },
+        "published": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "title",
+        "caption",
+        "imageUrl",
+        "mediaType",
+        "section",
+        "published",
+        "createdAt"
+      ]
+    },
+    "AnnualPlan": {
+      "title": "AnnualPlan",
+      "description": "Planned initiatives and annual roadmap items for Trinity and I.",
+      "type": "object",
+      "properties": {
+        "projectName": { "type": "string", "maxLength": 200 },
+        "description": { "type": "string", "maxLength": 2000 },
+        "purpose": { "type": "string", "maxLength": 1500 },
+        "expectedDate": { "type": "string", "maxLength": 100 },
+        "location": { "type": "string", "maxLength": 200 },
+        "objectives": { "type": "array" },
+        "estimatedBudget": { "type": "string", "maxLength": 200 },
+        "currentFunding": { "type": "string", "maxLength": 200 },
+        "sponsorshipNeeds": { "type": "string", "maxLength": 1000 },
+        "status": { "type": "string", "enum": ["Confirmed", "Planned", "Aspiration", "Fundraising", "In Progress", "Completed", "Confirmed to restart", "Confirmed to begin", "In development", "Future"] },
+        "year": { "type": "number" },
+        "published": { "type": "boolean" },
+        "sortOrder": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "projectName",
+        "description",
+        "purpose",
+        "expectedDate",
+        "location",
+        "status",
+        "year",
+        "published",
+        "sortOrder",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "AccountabilityRecord": {
+      "title": "AccountabilityRecord",
+      "description": "Verified financial summaries, reports, and testimonies.",
+      "type": "object",
+      "properties": {
+        "projectId": { "type": "string", "maxLength": 128 },
+        "projectTitle": { "type": "string", "maxLength": 200 },
+        "period": { "type": "string", "maxLength": 100 },
+        "year": { "type": "number" },
+        "recordType": { "type": "string", "enum": ["Financial Summary", "Project Report", "Testimony"] },
+        "fundsReceived": { "type": "number" },
+        "expenditure": { "type": "number" },
+        "outstandingFunds": { "type": "number" },
+        "currency": { "type": "string", "maxLength": 10 },
+        "summary": { "type": "string", "maxLength": 3000 },
+        "reportUrl": { "type": "string", "maxLength": 500 },
+        "testimonyQuote": { "type": "string", "maxLength": 1500 },
+        "testimonyAuthor": { "type": "string", "maxLength": 200 },
+        "testimonyRole": { "type": "string", "maxLength": 200 },
+        "verified": { "type": "boolean" },
+        "published": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "projectTitle",
+        "period",
+        "year",
+        "recordType",
+        "summary",
+        "verified",
+        "published",
+        "createdAt"
+      ]
+    },
+    "StudyResource": {
+      "title": "StudyResource",
+      "description": "Bible study materials, devotionals, teaching notes, and articles.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "maxLength": 250 },
+        "category": {
+          "type": "string",
+          "enum": [
+            "Bible Study",
+            "Devotional",
+            "Scripture Reflection",
+            "Teaching Notes",
+            "Community Discussion",
+            "Spiritual Growth",
+            "Recording / Video",
+            "Article"
+          ]
+        },
+        "scriptureRef": { "type": "string", "maxLength": 120 },
+        "author": { "type": "string", "maxLength": 150 },
+        "summary": { "type": "string", "maxLength": 600 },
+        "content": { "type": "string", "maxLength": 15000 },
+        "mediaUrl": { "type": "string", "maxLength": 500 },
+        "publishedDate": { "type": "string", "maxLength": 60 },
+        "published": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "title",
+        "category",
+        "scriptureRef",
+        "summary",
+        "content",
+        "publishedDate",
+        "published",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ReadingPlan": {
+      "title": "ReadingPlan",
+      "description": "CMS-managed Bible reading plans with daily schedules and discussion prompts.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "maxLength": 250 },
+        "planType": { "type": "string", "enum": ["Book Study", "Topical", "Devotional", "Series"] },
+        "book": { "type": "string", "maxLength": 120 },
+        "duration": { "type": "string", "maxLength": 100 },
+        "status": { "type": "string", "enum": ["Current", "Upcoming", "Completed"] },
+        "description": { "type": "string", "maxLength": 3000 },
+        "scheduleLines": { "type": "array" },
+        "discussionQuestions": { "type": "array" },
+        "coverUrl": { "type": "string", "maxLength": 500 },
+        "downloadUrl": { "type": "string", "maxLength": 500 },
+        "published": { "type": "boolean" },
+        "sortOrder": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "title",
+        "planType",
+        "book",
+        "duration",
+        "status",
+        "description",
+        "published",
+        "sortOrder",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "PartnershipApplication": {
+      "title": "PartnershipApplication",
+      "description": "Submitted partnership, sponsorship, and volunteering applications.",
+      "type": "object",
+      "properties": {
+        "fullName": { "type": "string", "minLength": 2, "maxLength": 150 },
+        "email": { "type": "string", "minLength": 5, "maxLength": 200 },
+        "phone": { "type": "string", "maxLength": 50 },
+        "organisation": { "type": "string", "maxLength": 200 },
+        "location": { "type": "string", "minLength": 2, "maxLength": 200 },
+        "category": {
+          "type": "string",
+          "enum": [
+            "Financial support",
+            "Material donations",
+            "Volunteering",
+            "Prayer support",
+            "Event sponsorship",
+            "Project partnerships",
+            "Organisational partnerships",
+            "Project Sponsorship",
+            "Financial Partnership",
+            "Strategic Partnership",
+            "Financial contributions",
+            "Sponsorship of projects",
+            "Material support",
+            "Prayer partnership",
+            "Collaboration on community initiatives"
+          ]
+        },
+        "interests": { "type": "array" },
+        "projectOfInterest": { "type": "string", "maxLength": 200 },
+        "supportType": { "type": "string", "maxLength": 200 },
+        "proposedContribution": { "type": "string", "maxLength": 1000 },
+        "message": { "type": "string", "maxLength": 3000 },
+        "consent": { "type": "boolean" },
+        "status": { "type": "string", "enum": ["New", "Reviewed", "Contacted", "Active", "Archived"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "fullName",
+        "email",
+        "phone",
+        "location",
+        "category",
+        "projectOfInterest",
+        "supportType",
+        "message",
+        "consent",
+        "status",
+        "createdAt"
+      ]
+    },
+    "ContactMessage": {
+      "title": "ContactMessage",
+      "description": "General and community enquiry messages submitted from the Contact page.",
+      "type": "object",
+      "properties": {
+        "fullName": { "type": "string", "minLength": 2, "maxLength": 150 },
+        "email": { "type": "string", "minLength": 5, "maxLength": 200 },
+        "inquiryType": {
+          "type": "string",
+          "enum": ["General Enquiry", "Bible Study & Joining", "Partnership Enquiry", "Media & Press"]
+        },
+        "subject": { "type": "string", "minLength": 2, "maxLength": 200 },
+        "message": { "type": "string", "minLength": 5, "maxLength": 3000 },
+        "status": { "type": "string", "enum": ["Unread", "Read", "Replied"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "fullName",
+        "email",
+        "inquiryType",
+        "subject",
+        "message",
+        "status",
+        "createdAt"
+      ]
+    },
+    "JoinInterest": {
+      "title": "JoinInterest",
+      "description": "Fellowship join interest forms submitted by prospective members.",
+      "type": "object",
+      "properties": {
+        "fullName": { "type": "string", "minLength": 2, "maxLength": 150 },
+        "email": { "type": "string", "minLength": 5, "maxLength": 200 },
+        "phone": { "type": "string", "maxLength": 50 },
+        "location": { "type": "string", "maxLength": 200 },
+        "howHeard": { "type": "string", "maxLength": 200 },
+        "hopingToFind": { "type": "string", "maxLength": 2000 },
+        "consent": { "type": "boolean" },
+        "status": { "type": "string", "enum": ["New", "Welcomed", "Archived"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "fullName",
+        "email",
+        "phone",
+        "location",
+        "howHeard",
+        "consent",
+        "status",
+        "createdAt"
+      ]
+    },
+    "NewsletterSubscriber": {
+      "title": "NewsletterSubscriber",
+      "description": "Email update subscribers from Newsletter, 2027 Plans Notify Me, and Reading Plans.",
+      "type": "object",
+      "properties": {
+        "email": { "type": "string", "minLength": 5, "maxLength": 200 },
+        "source": { "type": "string", "enum": ["newsletter", "2027-notify", "reading-plans", "connect"] },
+        "topic": { "type": "string", "maxLength": 200 },
+        "consent": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["email", "source", "consent", "createdAt"]
+    },
+    "AdminUser": {
+      "title": "AdminUser",
+      "description": "Authorised administrator accounts.",
+      "type": "object",
+      "properties": {
+        "email": { "type": "string", "maxLength": 200 },
+        "displayName": { "type": "string", "maxLength": 150 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["email", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/siteSettings/{settingId}": {
+      "schema": { "$ref": "#/entities/SiteSettings" },
+      "description": "Singleton site settings document at /siteSettings/main."
+    },
+    "/projects/{projectId}": {
+      "schema": { "$ref": "#/entities/Project" },
+      "description": "Portfolio of outreach and ministry projects."
+    },
+    "/mediaGallery/{mediaId}": {
+      "schema": { "$ref": "#/entities/MediaAsset" },
+      "description": "Documentary photography and media library."
+    },
+    "/annualPlans/{planId}": {
+      "schema": { "$ref": "#/entities/AnnualPlan" },
+      "description": "Annual roadmap and planned projects."
+    },
+    "/accountabilityRecords/{recordId}": {
+      "schema": { "$ref": "#/entities/AccountabilityRecord" },
+      "description": "Financial summaries, reports, and verified testimonies."
+    },
+    "/resources/{resourceId}": {
+      "schema": { "$ref": "#/entities/StudyResource" },
+      "description": "Bible study materials, devotionals, teaching notes, and articles."
+    },
+    "/readingPlans/{planId}": {
+      "schema": { "$ref": "#/entities/ReadingPlan" },
+      "description": "CMS-managed Bible reading plans."
+    },
+    "/partnershipApplications/{applicationId}": {
+      "schema": { "$ref": "#/entities/PartnershipApplication" },
+      "description": "PII-protected partnership applications submitted by visitors."
+    },
+    "/contactMessages/{messageId}": {
+      "schema": { "$ref": "#/entities/ContactMessage" },
+      "description": "PII-protected contact enquiries submitted by visitors."
+    },
+    "/joinInterests/{interestId}": {
+      "schema": { "$ref": "#/entities/JoinInterest" },
+      "description": "PII-protected community join interest submissions."
+    },
+    "/newsletterSubscribers/{subscriberId}": {
+      "schema": { "$ref": "#/entities/NewsletterSubscriber" },
+      "description": "PII-protected newsletter and notify-me signups."
+    },
+    "/admins/{adminUid}": {
+      "schema": { "$ref": "#/entities/AdminUser" },
+      "description": "Authorised admin user records."
+    }
+  }
+}

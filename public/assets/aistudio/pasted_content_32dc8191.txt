@@ -1,0 +1,844 @@
+BUILD A COMPLETE, BEAUTIFUL, ILLUSTRATIVE WEBSITE FOR TRINITY AND I
+
+PROJECT OVERVIEW
+
+Design and build a complete, modern, visually rich, highly illustrative, responsive website for TRINITY AND I, a Christian Bible study fellowship and community built around knowing God, growing in His Word, soul winning, spiritual development, and expressing God's love through practical action.
+
+This should not look like a generic church website, a typical NGO website, or a basic charity landing page.
+
+It should feel like a carefully art-directed Christian organisation with a strong identity, a meaningful story, a growing community, and a genuine commitment to impact.
+
+The website must communicate three things immediately:
+
+1. We are a community committed to knowing God and growing in His Word.
+2. We believe Christianity should be expressed through both spiritual growth and practical love.
+3. We are committed to making a visible difference, and we want others to become part of that mission.
+
+The website should be visually expressive, emotionally engaging, editorial, elegant, and professionally designed.
+
+Do not simply place text inside rectangular cards. Use meaningful photography, artistic compositions, typography, carefully designed sections, visual storytelling, subtle animations, and beautiful layouts.
+
+The final product should look like the website of an established international Christian movement.
+
+---
+
+1. BRAND IDENTITY
+
+Organisation name: TRINITY AND I
+
+Category: Christian Bible study fellowship / Christian community and outreach initiative.
+
+Core identity:
+Trinity and I exists to encourage people to develop a consistent relationship with God through His Word, grow spiritually, pursue soul winning, and express the love of Christ through meaningful actions.
+
+Origin story:
+Trinity and I began on January 29, out of a burden for soul winning and a desire to see people develop a consistent Bible study life.
+
+What started as an initiative to encourage spiritual growth has grown into a community of people connected through the shared pursuit of God.
+
+Although members are scattered across different locations, the community continues to build relationships, encourage accountability, study Scripture, and pursue opportunities to impact lives.
+
+Guiding philosophy:
+
+1% Better Every Day.
+
+Trinity and I believes that spiritual growth is a continuous journey. Every day presents an opportunity to know God more, understand His Word better, become more like Christ, and make meaningful progress.
+
+Even the smallest improvements matter.
+
+Suggested tagline:
+
+"Raising a generation that seeks God, grows in His Word, and expresses His love through action."
+
+Use this as the primary proposed tagline, but make it editable.
+
+Brand personality:
+
+- Christ-centred.
+- Passionate.
+- Welcoming.
+- Spiritually intentional.
+- Community-driven.
+- Accountable.
+- Compassionate.
+- Purposeful.
+- Youthful but mature.
+- Creative and forward-thinking.
+
+The website must communicate that Trinity and I is more than an online Bible study group. It is a community with a vision, a mission, people, projects, and a growing commitment to serving God and humanity.
+
+---
+
+2. VISUAL DIRECTION AND ART DIRECTION
+
+Create an exceptionally beautiful visual experience.
+
+The design should combine:
+
+- Contemporary editorial website design.
+- Premium Christian organisation branding.
+- Artistic African creative direction.
+- Modern digital storytelling.
+- Documentary-style photography.
+- Beautiful typography.
+- Subtle motion and transitions.
+- Rich photographic compositions.
+
+Colour direction
+
+Use the uploaded Trinity and I logo as the primary reference for the brand colours.
+
+Build a consistent colour system around it.
+
+Suggested supporting colours:
+
+- Deep charcoal or black for contrast.
+- Warm off-white and cream for breathing space.
+- Rich red or burgundy for selected accents.
+- Warm gold for highlights.
+- Neutral grey for secondary information.
+
+Do not force every section to use all these colours. Use a restrained, intentional palette.
+
+Typography
+
+Use a sophisticated combination of:
+
+- A beautiful expressive display font for major headings.
+- A clean contemporary sans-serif for body text.
+- A subtle editorial font where appropriate for quotations and scripture.
+
+Typography should be large, confident, well-spaced, and professionally arranged.
+
+Photography
+
+Photography is extremely important.
+
+Use the actual photographs I upload as authentic documentary material.
+
+Do not replace real photographs with AI-generated people.
+
+Do not distort, excessively filter, artificially recolour, or overprocess the photographs.
+
+Use large photographic sections, asymmetrical image compositions, photo grids, overlapping images, and editorial galleries.
+
+Make the images feel like visual evidence of a real community doing real work.
+
+Illustrative elements
+
+Use tasteful illustrations, abstract shapes, artistic lines, subtle textures, scripture-inspired visual details, and creative section transitions.
+
+Avoid excessive decorative elements.
+
+The design should be illustrative without becoming childish or cluttered.
+
+---
+
+3. HOMEPAGE
+
+The homepage is the most important part of the website.
+
+It should tell the Trinity and I story visually, even before someone reads everything.
+
+A. Navigation
+
+Create a beautiful navigation bar.
+
+Left:
+
+- Trinity and I logo (I will upload this separately).
+
+Right:
+
+- Home
+- About Us
+- Our Projects
+- Annual Plans
+- Accountability
+- Resources
+- Partner With Us
+
+Include a prominent button:
+
+"GET INVOLVED"
+
+On mobile, use an elegant functional navigation menu.
+
+The navigation should remain accessible while scrolling without unnecessarily occupying screen space.
+
+B. Hero section
+
+Create a visually striking, full-width hero section.
+
+Use a large, high-quality background photograph or an artistic composition featuring authentic Trinity and I activities.
+
+The hero should communicate the identity of the organisation immediately.
+
+Suggested headline:
+
+A GENERATION THAT SEEKS GOD.
+
+Supporting headline:
+
+"Growing in His Word. Living out His love. Making an eternal difference."
+
+Short introductory text:
+
+"Trinity and I is a Christ-centred community committed to building consistent Bible study lives, encouraging spiritual growth, pursuing soul winning, and expressing God's love through meaningful action."
+
+Primary CTA:
+"DISCOVER OUR STORY"
+
+Secondary CTA:
+"BE PART OF THE MISSION"
+
+Include subtle animation on the headline and imagery.
+
+The hero must be visually powerful, not overcrowded.
+
+C. Introduction: Who We Are
+
+Heading:
+
+MORE THAN A COMMUNITY. A PURSUIT OF GOD.
+
+Explain that Trinity and I is a Bible study fellowship built around the desire to know God more deeply and encourage others to develop a consistent life in His Word.
+
+Show the community's identity through a combination of:
+
+- Short introductory text.
+- A photograph of members.
+- A scripture reference.
+- A link to the About Us page.
+
+Use an asymmetrical editorial layout rather than an ordinary three-card layout.
+
+D. Our Foundation
+
+Create a beautiful section highlighting three central pillars:
+
+01 — THE WORD
+
+We believe in the importance of developing a consistent relationship with God's Word. Through Bible study, teaching, discussions, and accountability, we encourage members to grow in their understanding of Scripture.
+
+02 — THE PURSUIT
+
+We are intentional about seeking God, developing spiritual discipline, growing in faith, and becoming people whose lives reflect Christ.
+
+03 — THE EXPRESSION
+
+Our faith should be visible in how we love, serve, encourage, and impact others. We seek opportunities to express God's love through practical action.
+
+Give each pillar its own artistic visual treatment.
+
+E. Our Work in Action
+
+This should be one of the most visually impressive sections.
+
+Heading:
+
+FAITH THAT FINDS EXPRESSION.
+
+Introduce the various projects and initiatives of Trinity and I.
+
+Feature the Love Beyond Bars outreach as one of the organisation's documented projects.
+
+Use the photographs provided.
+
+Create a photographic gallery with:
+
+- Large feature photographs.
+- Smaller supporting photographs.
+- Project descriptions.
+- Dates and locations.
+- Project highlights.
+- A link to view the complete project.
+
+The first gallery should feature the Young People's Home, Katako, Jos outreach.
+
+Show the actual photographs I uploaded rather than generating replacements.
+
+F. Impact and Accountability Preview
+
+Heading:
+
+WE BELIEVE IN VISIBLE IMPACT.
+
+Explain that Trinity and I believes that meaningful work should be documented and communicated responsibly.
+
+Show a preview of:
+
+- Projects completed.
+- Activities undertaken.
+- Communities reached.
+- Funds received and utilised, where records are available.
+- Testimonies and feedback.
+
+Include a CTA:
+
+"EXPLORE OUR IMPACT"
+
+This section must lead to the full Accountability page.
+
+Never invent statistics, financial figures, beneficiary numbers, or achievements.
+
+Only publish verified information.
+
+G. Annual Vision
+
+Heading:
+
+THE WORK CONTINUES.
+
+Introduce the organisation's plans and projects for the year.
+
+Display upcoming initiatives with:
+
+- Project name.
+- Short description.
+- Expected date.
+- Location.
+- Objective.
+- Estimated budget, when available.
+- Funding or partnership needs.
+- Project status.
+
+Use a beautiful editorial timeline or project-board layout.
+
+CTA:
+
+"EXPLORE OUR PLANS"
+
+H. Partnership invitation
+
+This is a very important conversion section.
+
+Create a visually compelling section inviting individuals, organisations, churches, businesses, and institutions to partner with Trinity and I.
+
+Heading:
+
+BE PART OF SOMETHING ETERNAL.
+
+Supporting text:
+
+"The work of reaching lives, building people, and expressing God's love is a shared responsibility. We invite you to partner with Trinity and I as we continue to pursue this vision."
+
+Display four partnership opportunities:
+
+1. PROJECT SPONSORSHIP — Support a specific Trinity and I project.
+2. FINANCIAL PARTNERSHIP — Support the continuous work and activities of the organisation.
+3. VOLUNTEERING — Contribute your time, skills, and abilities.
+4. STRATEGIC PARTNERSHIP — Collaborate with us as an organisation, church, business, or institution.
+
+CTA:
+
+"PARTNER WITH US"
+
+I. Scripture and reflection
+
+Create an elegant scripture section that can feature a Bible verse, a short reflection, or a message from Trinity and I.
+
+This section should be editable through the website dashboard.
+
+J. Footer
+
+Include:
+
+- Logo.
+- Short organisational description.
+- Navigation links.
+- Project links.
+- Partnership link.
+- Contact information.
+- Social media links.
+- Copyright information.
+
+Footer statement:
+
+"TRINITY AND I — Growing in His Word. Living out His love."
+
+---
+
+4. ABOUT US PAGE
+
+Create a complete About Us page.
+
+This page should help visitors understand the organisation beyond its homepage introduction.
+
+Include the following sections:
+
+Our Story
+
+Tell the story of how Trinity and I began on January 29.
+
+Explain the original burden for soul winning and the desire to encourage people to develop consistent Bible study habits.
+
+Show how the initiative has grown into a community of people united by a common pursuit of God.
+
+Our Vision
+
+Use this proposed vision statement as an editable starting point:
+
+"To raise a generation of people who genuinely seek God, grow in His Word, reflect the character of Christ, and express His love to the world."
+
+Our Mission
+
+Use this proposed mission statement:
+
+"To build a Christ-centred community that encourages consistent Bible study, spiritual development, accountability, soul winning, and practical expressions of God's love."
+
+Our Values
+
+Feature:
+
+- The Word of God.
+- Spiritual growth.
+- Prayer and fellowship.
+- Accountability.
+- Soul winning.
+- Love and service.
+- Integrity.
+- Continuous improvement.
+
+Our Philosophy: 1% Better Every Day
+
+Give this philosophy its own visually distinctive section.
+
+Explain that growth is not always measured by dramatic achievements. Sometimes it is the small, consistent steps taken in obedience to God that produce meaningful transformation.
+
+Our Community
+
+Use actual photographs of members, meetings, activities, and outreach projects.
+
+Make the page feel personal, authentic, and welcoming.
+
+Include a CTA to join the community.
+
+Do not invent the names, biographies, or official positions of leaders. Make leadership information editable.
+
+---
+
+5. OUR PROJECTS PAGE
+
+Create a dedicated project portfolio.
+
+This page should function as an archive of the work Trinity and I has undertaken.
+
+Every project should have its own detailed page.
+
+Each project should contain:
+
+1. Project title.
+2. Project category.
+3. Project description.
+4. The reason behind the project.
+5. Objectives.
+6. Date.
+7. Location.
+8. Photographs and videos.
+9. Activities carried out.
+10. People or communities reached, when verified.
+11. Financial information, where available.
+12. Outcomes and lessons.
+13. Testimonies and feedback.
+14. A project report.
+15. Related sponsorship opportunities.
+
+Featured project: LOVE BEYOND BARS
+
+Introduce Love Beyond Bars as a Trinity and I outreach initiative.
+
+The documented project took place at:
+
+Young People's Home, Katako, Jos, Plateau State, Nigeria.
+
+Use the supplied outreach photographs as the primary visual material.
+
+Create an attractive project presentation with:
+
+- An impactful hero photograph.
+- Project overview.
+- Why the project matters.
+- Activities and highlights.
+- Photo documentation.
+- Testimonies and reflections.
+- Accountability information.
+- A section for future related initiatives.
+
+The project should be presented as part of Trinity and I's practical expression of Christian love.
+
+Do not fabricate activities, outcomes, quotations, or financial information.
+
+Future projects
+
+Create an expandable project archive where new initiatives can be added without redesigning the website.
+
+Each project must have a status:
+
+- Upcoming.
+- Ongoing.
+- Completed.
+
+Allow filtering by project category and status.
+
+---
+
+6. ANNUAL PLANS PAGE
+
+Create a dedicated page for the organisation's annual vision and project roadmap.
+
+This page should make it possible for visitors to understand what Trinity and I intends to accomplish throughout the year.
+
+Use a beautiful timeline-based presentation.
+
+Each planned project should display:
+
+- Project name.
+- Description.
+- Purpose.
+- Expected date or period.
+- Location.
+- Objectives.
+- Estimated budget.
+- Current funding.
+- Outstanding sponsorship needs.
+- Progress status.
+
+Allow visitors to click on a project to see its full details.
+
+Include a prominent invitation:
+
+HELP US MAKE THE VISION A REALITY.
+
+CTA:
+
+"SPONSOR A PROJECT"
+
+The annual plan must be editable so that new projects, changes in dates, revised budgets, and completed activities can be updated without rebuilding the website.
+
+Do not insert fictional projects or budgets. Use clearly labelled placeholders until actual information is supplied.
+
+---
+
+7. ACCOUNTABILITY AND IMPACT PAGE
+
+This page is essential.
+
+It should communicate that Trinity and I takes responsibility for the work entrusted to it.
+
+The purpose is to allow members, partners, sponsors, and the public to see what has been done and understand how resources have been used.
+
+Heading:
+
+TRANSPARENCY IS PART OF THE WORK.
+
+Create the following sections:
+
+Project documentation
+
+Display photographs, videos, project descriptions, and reports from completed activities.
+
+Financial accountability
+
+Create a clear financial reporting interface showing, where records are available:
+
+- Total funds received.
+- Donations and contributions.
+- Project expenditure.
+- Outstanding funds.
+- Project-specific financial summaries.
+
+Every financial entry should be tied to a project or reporting period where possible.
+
+Project reports
+
+Allow PDF reports and supporting documents to be uploaded and viewed.
+
+Testimonies and feedback
+
+Display verified feedback, testimonies, and experiences from project participants and partners, with appropriate permission.
+
+Accountability archive
+
+Allow visitors to browse previous reports by year and project.
+
+The page should be beautiful and easy to understand, not an intimidating financial spreadsheet.
+
+Never generate fictional financial figures or claim that unverified work has been completed.
+
+---
+
+8. PARTNER WITH US PAGE
+
+Build a complete partnership and sponsorship page.
+
+Heading:
+
+YOUR PARTNERSHIP CAN HELP REACH A LIFE.
+
+Explain that Trinity and I welcomes people and organisations who share an interest in supporting Christian growth, community development, and practical expressions of love.
+
+Create separate partnership pathways:
+
+Sponsor a project
+
+Allow a visitor to select a specific upcoming project and express interest in supporting it.
+
+Become a financial partner
+
+Allow people to express interest in making regular or one-time contributions.
+
+Volunteer with us
+
+Allow people to offer their skills, time, and services.
+
+Institutional partnership
+
+Invite churches, organisations, businesses, and institutions to collaborate.
+
+Partnership application form
+
+Build a functional form with these fields:
+
+- Full name.
+- Email address.
+- Phone number.
+- Organisation (optional).
+- Country and location.
+- Partnership category.
+- Project of interest.
+- Type of support offered.
+- Proposed contribution or support.
+- Message.
+- Consent to be contacted.
+
+Include a submit button:
+
+"SUBMIT PARTNERSHIP APPLICATION"
+
+Show a proper success message after submission.
+
+The form must be connected to a real submission destination, such as a supported form backend or configured email service. Do not create a fake submission experience.
+
+Include a separate section for people who simply want to learn more about partnering.
+
+---
+
+9. BIBLE STUDY AND RESOURCES PAGE
+
+Remember that Trinity and I is fundamentally a Bible study fellowship.
+
+This part of the website should not be overlooked.
+
+Create a resource library featuring:
+
+- Bible study materials.
+- Devotionals.
+- Scripture reflections.
+- Teaching notes.
+- Community discussions.
+- Spiritual growth resources.
+- Selected recordings or videos.
+- Articles and publications.
+
+Include categories and search functionality.
+
+Make the content easy to browse on mobile.
+
+Allow administrators to publish new resources without editing code.
+
+Include an invitation to develop a consistent Bible study life.
+
+---
+
+10. COMMUNITY AND CONTACT
+
+Create a welcoming contact page.
+
+Include:
+
+- Contact form.
+- Official email address (to be supplied).
+- Social media links (to be supplied).
+- Community joining link (to be supplied).
+- Partnership enquiries.
+- General enquiries.
+
+Include a clear invitation to connect with Trinity and I.
+
+Do not invent contact information or social media handles.
+
+---
+
+11. CONTENT MANAGEMENT AND ADMINISTRATION
+
+The website must be manageable after it is created.
+
+Build or configure a functional content management system.
+
+The administrator should be able to:
+
+- Edit homepage text.
+- Update vision and mission statements.
+- Upload new photographs.
+- Add projects.
+- Edit project descriptions.
+- Publish project reports.
+- Add financial accountability records.
+- Update annual plans.
+- Change project statuses.
+- Upload Bible study resources.
+- Publish articles.
+- Review partnership applications.
+- Update contact details.
+- Change social media links.
+
+The project archive, accountability page, annual plans, and resource library should all be dynamically manageable.
+
+Do not hardcode everything into the frontend.
+
+Use an appropriate database or CMS supported by the platform.
+
+---
+
+12. INTERACTIONS AND ANIMATIONS
+
+The website should feel alive without becoming distracting.
+
+Use:
+
+- Elegant page transitions.
+- Subtle scroll-triggered reveals.
+- Gentle image parallax where appropriate.
+- Smooth navigation.
+- Beautiful hover states.
+- Animated counters only for verified statistics.
+- Subtle transitions between project gallery images.
+- Smooth accordion interactions.
+- A responsive mobile navigation menu.
+
+Animations should be smooth, restrained, and professional.
+
+Respect reduced-motion accessibility preferences.
+
+Avoid excessive bouncing, spinning, flashing, or unnecessary movement.
+
+---
+
+13. RESPONSIVENESS
+
+Build the entire website for:
+
+- Desktop computers.
+- Laptops.
+- Tablets.
+- Android phones.
+- iPhones.
+
+The mobile experience must be carefully designed, not simply a compressed desktop layout.
+
+Ensure:
+
+- No horizontal overflow.
+- Readable typography.
+- Properly cropped photographs.
+- Comfortable touch targets.
+- Functional navigation.
+- Well-arranged project galleries.
+- Easy-to-use application forms.
+- Fast loading.
+
+---
+
+14. TECHNICAL REQUIREMENTS
+
+Build a complete, functional website rather than a static visual mockup.
+
+Requirements:
+
+- Semantic HTML.
+- Clean, maintainable code.
+- Responsive CSS.
+- Optimised images.
+- Search engine optimisation.
+- Appropriate page titles and descriptions.
+- Accessible contrast and keyboard navigation.
+- Fast page loading.
+- Secure form handling.
+- HTTPS support.
+- Social sharing metadata.
+- A favicon based on the uploaded logo.
+- A custom 404 page.
+
+Prepare the website to use the domain:
+
+trinityandi.org
+
+This is the proposed domain; do not assume it has already been purchased or connected.
+
+Keep the website easy to deploy to a custom domain.
+
+---
+
+15. IMAGE AND ASSET INSTRUCTIONS
+
+I will upload:
+
+1. The official Trinity and I logo.
+2. A photograph of members at Young People's Home.
+3. A Trinity and I family meeting artwork.
+4. A photograph from our outreach activity.
+5. Additional photographs and graphics as the website develops.
+
+Use these uploaded assets intelligently.
+
+Important instructions:
+
+- The official logo must be the primary brand mark.
+- Preserve the original appearance of the logo.
+- Do not recreate or replace the logo with an AI-generated version.
+- Use the Young People's Home group photograph in the community or outreach sections.
+- Use the family meeting artwork in an appropriate community or event section.
+- Use the outreach photograph in the Love Beyond Bars project documentation.
+- Additional images should be used in relevant project galleries and editorial compositions.
+- Do not use the same photograph repeatedly just to fill empty spaces.
+- Do not invent photographs of projects that have not happened.
+- Do not generate fake beneficiaries, volunteers, or members.
+- Do not alter the actual events depicted in the photographs.
+
+The website should feel authentic.
+
+---
+
+16. FINAL DESIGN EXPECTATION
+
+I want something exceptional.
+
+Think of a beautifully designed digital publication combined with the website of a modern Christian movement.
+
+The design must have a strong visual hierarchy.
+
+Use large editorial headlines, beautifully composed photography, creative spacing, artistic section backgrounds, elegant typography, and carefully designed interactions.
+
+Avoid:
+
+- Generic church website templates.
+- Excessive rounded cards.
+- Repetitive three-column layouts.
+- Generic stock photographs.
+- Unnecessary gradients.
+- Overcrowded sections.
+- Excessive icons.
+- AI-looking illustrations of people.
+- Fake statistics.
+- Placeholder text presented as real organisational information.
+
+The website should tell a coherent story from beginning to end:
+
+WHO WE ARE → WHAT WE BELIEVE → WHAT WE DO → WHAT WE HAVE DONE → WHAT WE PLAN TO DO → HOW WE REMAIN ACCOUNTABLE → HOW YOU CAN PARTNER WITH US.
+
+Most importantly, the website must make a visitor feel that Trinity and I is a real, active, intentional community with a genuine commitment to God, His Word, and people.
+
+Build the complete website with all the pages, sections, responsive layouts, and functional elements described above.
+
+Do not stop at a homepage concept or a visual prototype. Create the complete website experience.

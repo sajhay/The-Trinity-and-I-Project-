@@ -1,0 +1,6 @@
+{
+  "name": "TRINITY AND I",
+  "description": "A Christ-centred Bible study fellowship and community committed to knowing God, growing in His Word, soul winning, and expressing His love through practical action.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

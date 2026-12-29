@@ -1,0 +1,308 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Sora", "DM Sans", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-scripture: "Cormorant Garamond", Georgia, serif;
+
+  --color-orange-dark: #5E1D07;
+  --color-orange-card: #78270B;
+  --color-orange-primary: #F07824;
+  --color-orange-deep: #B94F1D;
+  --color-amber-warm: #F5A33B;
+  --color-apricot-soft: #F9C68D;
+  --color-cream-ink: #FFF6EC;
+  --color-ivory-muted: #F6D5B4;
+  --color-charcoal-deep: #21170F;
+  --color-garden-forest: #173B2C;
+  --color-garden-emerald: #266044;
+  --color-garden-leaf: #529B6B;
+  --color-garden-sage: #93D3A3;
+}
+
+@layer base {
+  :root {
+    --color-bg-primary: #5E1D07;
+    --color-bg-surface: #77270B;
+    --color-bg-deep: #441304;
+    --color-ink: #FFF6EC;
+    --color-muted: #F3CFA9;
+    --color-orange: #F07824;
+    --color-orange-deep: #B94F1D;
+    --color-amber: #F5A33B;
+    --color-apricot: #F9C68D;
+    --color-forest-accent: #173B2C;
+    --color-emerald-accent: #266044;
+    --color-leaf-accent: #529B6B;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #5E1D07;
+    color: #FFF6EC;
+  }
+
+  h1, h2, h3, .font-display-sora {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .font-scripture {
+    font-family: var(--font-scripture);
+    font-style: italic;
+  }
+
+  *:focus-visible {
+    outline: 3px solid #93D3A3;
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Warm botanical sway, sunlight drift, butterfly float, and gentle creature breathing */
+@keyframes leafSwaySlow {
+  0%, 100% {
+    transform: rotate(-2deg) translateY(0px);
+  }
+  50% {
+    transform: rotate(2.2deg) translateY(-4px);
+  }
+}
+
+@keyframes leafSwayAlt {
+  0%, 100% {
+    transform: rotate(1.8deg) translateY(0px);
+  }
+  50% {
+    transform: rotate(-2.2deg) translateY(4px);
+  }
+}
+
+@keyframes pollenDrift {
+  0%, 100% {
+    transform: translate3d(0px, 0px, 0px) scale(0.95);
+    opacity: 0.35;
+  }
+  40% {
+    transform: translate3d(16px, -24px, 0px) scale(1.12);
+    opacity: 0.85;
+  }
+  75% {
+    transform: translate3d(-10px, -42px, 0px) scale(1);
+    opacity: 0.5;
+  }
+}
+
+@keyframes seedCueBob {
+  0%, 100% {
+    transform: translateY(0px);
+    opacity: 0.85;
+  }
+  50% {
+    transform: translateY(7px);
+    opacity: 1;
+  }
+}
+
+@keyframes wingFlutter {
+  0%, 100% {
+    transform: scaleX(1) scaleY(1);
+  }
+  50% {
+    transform: scaleX(0.45) scaleY(1.04);
+  }
+}
+
+@keyframes gentleHop {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  45% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes fireflyGlow {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(0.88);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.22);
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(1.5deg);
+  }
+}
+
+@keyframes deerBreathe {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-2.5px) rotate(-0.8deg);
+  }
+}
+
+@keyframes orbitSpinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes sunBeamShimmer {
+  0%, 100% {
+    opacity: 0.72;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes gardenPanoramaDrift {
+  0%, 100% {
+    transform: scale(1.06) translate3d(0px, 0px, 0px);
+  }
+  50% {
+    transform: scale(1.095) translate3d(-0.6%, -0.5%, 0px);
+  }
+}
+
+@keyframes gardenCanopySway {
+  0%, 100% {
+    transform: scale(1.03) translate3d(0px, 0px, 0px) rotate(0deg);
+  }
+  50% {
+    transform: scale(1.05) translate3d(0.4%, 0.4%, 0px) rotate(0.45deg);
+  }
+}
+
+.animate-leaf-sway {
+  animation: leafSwaySlow 6.5s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+.animate-leaf-sway-alt {
+  animation: leafSwayAlt 8s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+.animate-pollen {
+  animation: pollenDrift 10s ease-in-out infinite;
+}
+
+.animate-seed-bob {
+  animation: seedCueBob 3.4s ease-in-out infinite;
+}
+
+.animate-wing {
+  animation: wingFlutter 0.55s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.animate-rabbit-hop {
+  animation: gentleHop 3.2s ease-in-out infinite;
+}
+
+.animate-firefly {
+  animation: fireflyGlow 3.2s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.animate-float-slow {
+  animation: floatSlow 5.5s ease-in-out infinite;
+}
+
+.animate-deer-breathe {
+  animation: deerBreathe 4.8s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+.animate-orbit-slow {
+  animation: orbitSpinSlow 42s linear infinite;
+  transform-origin: center;
+}
+
+.animate-sunbeam {
+  animation: sunBeamShimmer 5s ease-in-out infinite;
+}
+
+.animate-garden-panorama {
+  animation: gardenPanoramaDrift 22s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-garden-canopy {
+  animation: gardenCanopySway 14s ease-in-out infinite;
+  transform-origin: top center;
+  will-change: transform;
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.eyebrow-label {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 1.4;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.type-hero {
+  font-size: clamp(2.35rem, 4.8vw, 4.25rem);
+  line-height: 1.07;
+  letter-spacing: -0.025em;
+}
+
+.type-page-h1 {
+  font-size: clamp(2.1rem, 4vw, 3.6rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.type-h2 {
+  font-size: clamp(1.75rem, 3.1vw, 2.75rem);
+  line-height: 1.16;
+  letter-spacing: -0.015em;
+}
+
+.type-h3 {
+  font-size: clamp(1.35rem, 2vw, 1.85rem);
+  line-height: 1.25;
+}
+
+.type-big-stat {
+  font-size: clamp(3.25rem, 6.5vw, 5.75rem);
+  line-height: 0.96;
+  letter-spacing: -0.03em;
+}
